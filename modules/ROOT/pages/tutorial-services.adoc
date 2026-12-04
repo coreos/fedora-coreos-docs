@@ -91,7 +91,7 @@ storage:
         local: public-ipv4.sh
 ----
 
-NOTE: Check the Butane https://coreos.github.io/butane/examples/[Examples] and https://coreos.github.io/butane/specs/[Configuration specifications] for more details about local file includes.
+NOTE: Check the Butane https://coreos.github.io/ignition/butane/examples/[Examples] and https://coreos.github.io/ignition/butane/specs/[Configuration specifications] for more details about local file includes.
 
 With the files `public-ipv4.sh`, `issuegen-public-ipv4.service`, and `services.bu` in the current working directory we can now convert to Ignition:
 
