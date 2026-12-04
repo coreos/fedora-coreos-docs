@@ -70,7 +70,7 @@ passwd:
 
 You have to use `butane` with the `--files-dir` parameter to allow loading files from disk when converting to Ignition configurations for this to work.
 
-NOTE: Check the https://coreos.github.io/butane/specs/[Configuration specifications] for more details and which versions
+NOTE: Check the https://coreos.github.io/ignition/butane/specs/[Configuration specifications] for more details and which versions
 of your selected variant support it. Generally, each file may contain multiple SSH keys, one per line, and you may
 additionally specify inline `ssh_authorized_keys` as well as long as the SSH keys are unique.
 
