@@ -27,6 +27,19 @@ Fedora CoreOS (FCOS) has several individual update streams that are available to
 
 When following a stream, a system is updated automatically when a new release is rolled out on that stream. While all streams of FCOS are automatically tested, it is strongly encouraged for users to devote a percentage of their FCOS deployment to running the `testing` and `next` streams. This ensures possible breaking changes can be caught early enough that `stable` deployments experience fewer regressions.
 
+== Checking the Current Stream
+
+To check which update stream the running system uses, run:
+
+[source,bash]
+----
+rpm-ostree status
+----
+
+Under `Deployments`, find the entry marked with `●`.
+This marks the currently booted deployment, even if a pending update appears above it.
+For example, if the image reference ends in `quay.io/fedora/fedora-coreos:stable`, the system is running the `stable` stream.
+
 == Switching to a Different Stream
 
 In order to switch between the different streams of Fedora CoreOS (FCOS) a user can leverage the `rpm-ostree rebase` command.
